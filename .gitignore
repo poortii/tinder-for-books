@@ -1,0 +1,8 @@
+# Go specific ignores
+*.exe
+*.bin
+# Dependency folder
+go.mod
+go.sum
+# Environment variables or secrets
+.env
